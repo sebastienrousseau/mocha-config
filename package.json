@@ -59,8 +59,8 @@
   "overrides": {
     "brace-expansion@>=2.0.0 <2.1.4": ">=2.1.4 <3.0.0",
     "serialize-javascript@<=7.0.4": ">=7.0.5 <8.0.0",
-    "glob": "^14.0.2",
-    "minimatch": "^11.0.1"
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
   },
   "engines": {
     "node": ">=20.0.0"
